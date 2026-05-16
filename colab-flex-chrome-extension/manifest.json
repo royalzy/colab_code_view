@@ -1,0 +1,26 @@
+{
+    "name": "Colab Flex",
+    "version": "1.0",
+    "description": "Display Colab Block input and output in columns",
+    "author": "O. Inha",
+    "manifest_version": 3,
+    "permissions": ["activeTab"],
+    "host_permissions": [
+        "*://colab.research.google.com/*",
+        "file:///*"
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": ["colab-flex.css"],
+            "matches": ["*://colab.research.google.com/*", "file:///*"]
+        }
+    ],
+    "content_scripts": [
+        {
+            "matches": ["*://colab.research.google.com/*", "file:///*"],
+            "js": ["content_script.js"],
+            "css": ["colab-flex.css"]
+        }
+    ],
+    "action": {}
+}
